@@ -1,0 +1,96 @@
+Patient: Rajesh Sharma, Age 48, Male
+Date: May 7, 2026
+
+COMPLETE BLOOD COUNT (CBC)
+--------------------------
+Hemoglobin:       15.1 g/dL      (Normal: 13.5-17.5)
+Hematocrit:       44%            (Normal: 41-53%)
+WBC:              6.8 x10^3/uL   (Normal: 4.5-11.0)
+Platelets:        220 x10^3/uL   (Normal: 150-400)
+
+LIPID PANEL
+-----------
+
+Total Cholesterol: 238 mg/dL     (Normal: <200)
+LDL Cholesterol:   162 mg/dL     (Normal: <100)
+HDL Cholesterol:   36 mg/dL      (Normal: >40)
+Triglycerides:     188 mg/dL     (Normal: <150)
+
+METABOLIC PANEL
+---------------
+
+Glucose (Fasting): 92 mg/dL      (Normal: 70-99)
+HbA1c:             5.3%          (Normal: <5.7%)
+Creatinine:        1.0 mg/dL     (Normal: 0.7-1.3)
+eGFR:              82 mL/min     (Normal: >60)
+
+LIVER FUNCTION
+--------------
+
+ALT (SGPT):        32 U/L        (Normal: 7-56)
+AST (SGOT):        28 U/L        (Normal: 10-40)
+Alkaline Phosphatase: 88 U/L     (Normal: 44-147)
+Total Bilirubin:  0.9 mg/dL      (Normal: 0.1-1.2)
+Albumin:           4.3 g/dL      (Normal: 3.5-5.0)
+Total Protein:     7.1 g/dL      (Normal: 6.0-8.3)
+
+KIDNEY FUNCTION
+---------------
+
+Blood Urea Nitrogen (BUN): 16 mg/dL   (Normal: 7-20)
+Uric Acid:                5.8 mg/dL   (Normal: 3.5-7.2)
+Sodium:                   140 mmol/L  (Normal: 135-145)
+Potassium:                4.3 mmol/L  (Normal: 3.5-5.0)
+Chloride:                 102 mmol/L  (Normal: 98-106)
+
+THYROID FUNCTION
+----------------
+
+TSH:              2.4 uIU/mL     (Normal: 0.4-4.0)
+Free T4:           1.2 ng/dL     (Normal: 0.8-1.8)
+
+IRON STUDIES
+------------
+
+Serum Iron:       98 ug/dL       (Normal: 60-170)
+Ferritin:         145 ng/mL      (Normal: 30-400)
+TIBC:             320 ug/dL      (Normal: 250-450)
+
+VITAMIN PANEL
+-------------
+
+Vitamin D (25-OH): 28 ng/mL      (Normal: 30-100)
+Vitamin B12:      510 pg/mL      (Normal: 200-900)
+Folate:           9.8 ng/mL      (Normal: >3.0)
+
+INFLAMMATORY MARKERS
+--------------------
+
+C-Reactive Protein (CRP): 2.1 mg/L   (Normal: <3.0)
+ESR:                     12 mm/hr    (Normal: 0-20)
+
+URINALYSIS
+----------
+
+Color:             Yellow         (Normal)
+Appearance:        Clear          (Normal)
+Specific Gravity:  1.018          (Normal: 1.005-1.030)
+pH:                6.2            (Normal: 5.0-8.0)
+Protein:           Negative
+Glucose:           Negative
+Ketones:           Negative
+Blood:             Negative
+
+PHYSICIAN'S REMARKS
+-------------------
+
+- CBC parameters are within normal limits.
+- Lipid profile indicates elevated total cholesterol and LDL with low HDL.
+- Blood glucose and HbA1c are within normal range.
+- Liver and kidney function tests are within normal limits.
+- Vitamin D is mildly insufficient.
+- Recommend dietary modifications, regular exercise, and follow-up lipid profile in 3-6 months.
+
+-----------------------------------------
+End of Laboratory Report
+-----------------------------------------
